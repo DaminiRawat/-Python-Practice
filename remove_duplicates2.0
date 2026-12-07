@@ -1,0 +1,4 @@
+def remove_duplicates(items):
+    return list(dict.fromkeys(items))
+plants = ["Plant A", "Plant B", "Plant A", "PlantC", "Plant B"]
+print(remove_duplicates(plants))
