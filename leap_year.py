@@ -4,4 +4,5 @@ def is_leap_year(year):
     return False
 
 print(is_leap_year(2026))
+Print(is_leap_year(2020))
 
